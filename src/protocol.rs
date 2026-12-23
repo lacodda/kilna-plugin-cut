@@ -66,6 +66,7 @@ pub fn manifest(now: &Settings) -> Value {
         "protocol_version": PROTOCOL_VERSION,
         "name": "cut",
         "version": env!("CARGO_PKG_VERSION"),
+        "repository": env!("CARGO_PKG_REPOSITORY"),
         "description": "Builds a short out of its stretches under the look of its channel: a vertical 1080x1920 video with the picture, the ground, the stamp, the sign that moves with the sound, the words lit as they are sung, and the cover at the end.",
         "descriptions": {
             "ru": "Собирает шортс из его отрезков в оформлении канала: вертикальное видео 1080x1920 с картинкой, подложкой, печатью, знаком, который движется под звук, словами, загорающимися по мере пения, и обложкой в конце."
